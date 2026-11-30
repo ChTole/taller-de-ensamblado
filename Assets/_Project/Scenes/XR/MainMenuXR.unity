@@ -5530,6 +5530,7 @@ GameObject:
   - component: {fileID: 678933521}
   - component: {fileID: 678933523}
   - component: {fileID: 678933522}
+  - component: {fileID: 678933524}
   m_Layer: 5
   m_Name: Version
   m_TagString: Untagged
@@ -5656,6 +5657,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 678933520}
   m_CullTransparentMesh: 1
+--- !u!114 &678933524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 678933520}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3284e57b55b0bc79d9de85be9319cd5d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AssemblyWorkshop.UI::AssemblyWorkshop.UI.VersionLabel
+  format: "Versi\xF3n {0}"
 --- !u!1 &685517342
 GameObject:
   m_ObjectHideFlags: 0
@@ -10911,6 +10925,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: AssemblyWorkshop.Telemetry::AssemblyWorkshop.Telemetry.BitacoraSessionStarter
   finishTimeoutSeconds: 5
+  sessionUrlFormat: https://bitacora-tablero.netlify.app/{simulation}/sesiones/{session}
 --- !u!4 &1279280402
 Transform:
   m_ObjectHideFlags: 0
@@ -15647,7 +15662,7 @@ MonoBehaviour:
   head: {fileID: 1962144018}
   distance: 1
   heightOffset: 0.1
-  angleMargin: 60
+  angleMargin: 75
   distanceMargin: 0.25
   smoothTime: 0.6
 --- !u!114 &1728649743
