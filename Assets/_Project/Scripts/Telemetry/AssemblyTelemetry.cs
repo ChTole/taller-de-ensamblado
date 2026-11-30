@@ -261,12 +261,9 @@ namespace AssemblyWorkshop.Telemetry
 
         private void OnAssemblyRestarted(AssemblyResult result)
         {
-            // The session continues: restarting the assembly is part of the learning process
-            Track("assembly_reset", new
-            {
-                joints_completed = result.JointsCompleted,
-                elapsed_seconds = Round(result.DurationSeconds)
-            });
+            // The session continues: restarting the assembly is part of the learning process.
+            // Each attempt sends its full summary, so the totals of the session add up every attempt.
+            Track("assembly_reset", Summary(result));
         }
 
         private void OnAssemblyChecked(AssemblyResult result)

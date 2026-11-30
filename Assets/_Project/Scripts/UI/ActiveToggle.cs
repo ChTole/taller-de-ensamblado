@@ -7,7 +7,6 @@ namespace AssemblyWorkshop.UI
     /// Shows and hides an object from a button, e.g. the options panel. The button calls Toggle from On Click ().
     /// It must be on an object that stays active, not on the target itself.
     /// </summary>
-    [DisallowMultipleComponent]
     public class ActiveToggle : MonoBehaviour
     {
         [SerializeField] private GameObject target;
